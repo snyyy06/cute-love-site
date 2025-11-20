@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/cute-love-site/static/css/main.b3f2f30f.css",
-    "main.js": "/cute-love-site/static/js/main.ae784fd6.js",
+    "main.js": "/cute-love-site/static/js/main.819322c9.js",
     "static/js/453.daa76c02.chunk.js": "/cute-love-site/static/js/453.daa76c02.chunk.js",
     "index.html": "/cute-love-site/index.html",
     "main.b3f2f30f.css.map": "/cute-love-site/static/css/main.b3f2f30f.css.map",
-    "main.ae784fd6.js.map": "/cute-love-site/static/js/main.ae784fd6.js.map",
+    "main.819322c9.js.map": "/cute-love-site/static/js/main.819322c9.js.map",
     "453.daa76c02.chunk.js.map": "/cute-love-site/static/js/453.daa76c02.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.b3f2f30f.css",
-    "static/js/main.ae784fd6.js"
+    "static/js/main.819322c9.js"
   ]
 }
