@@ -5,7 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 function LoveThemeSite() {
   const [screen, setScreen] = useState("intro");
 
-  const couplePic = "/mnt/data/7b8a0f05-d5e2-4207-8845-9cc0148c23c4.jpg"; // uploaded by you
+  const couplePic = process.env.PUBLIC_URL + "/images/couple.jpg";
   const chibiGif = "https://i.pinimg.com/originals/64/d2/44/64d244dedbce37f688a9c2555d13b45a.gif"; // chibi
 
   /* ---------- HEART CURSOR (outline heart) ---------- */
